@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.split-image-channels",
+  "kind": "core",
+  "locale": "ru",
+  "title": "Разделение каналов изображения",
+  "summary": "Разделяет изображение на красный, зелёный и синий каналы и маску прозрачности. Каждый цветовой выход — трёхканальное серое IMAGE: яркость во всех трёх каналах равна значению выбранного исходного канала.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "SplitImageChannels",
+    "pythonModule": "comfy_extras.nodes_compositing",
+    "packageId": "comfy-core",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.47.0",
+    "frontend": ">=1.59.15",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "ComfyUI 0.47.0 @ 4ff9e8438fef74e5953a852e9ce22b738f0c837a"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "SplitImageChannels",
+    "image/compositing"
+  ],
+  "searchAliases": [
+    "SplitImageChannels",
+    "Разделение каналов изображения"
+  ],
+  "concepts": [
+    "Разделение каналов изображения"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned implementation review; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08",
+    "schemaHash": "sha256:518b3a89e33d067fa4b76f16375dd908555ef3fba0ebc9f0375a979e7a39c2c2"
+  },
+  "sources": [
+    {
+      "sourceId": "core.split-image-channels-source",
+      "title": "SplitImageChannels implementation",
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_compositing.py#L189-L215",
+      "publisher": "Comfy-Org",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "назначение",
+        "параметры",
+        "ограничения"
+      ]
+    }
+  ]
+}

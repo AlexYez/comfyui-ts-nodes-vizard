@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.model-merge-mini-max-h3",
+  "kind": "core",
+  "locale": "ru",
+  "title": "Смешивание моделей MiniMax H3 по блокам",
+  "summary": "Смешивает две совместимые модели MiniMax H3, задавая долю model1 отдельно для проекций, двух блоков token_refiner, 50 основных блоков и выходных слоёв. Буферы сохраняются от model1.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "ModelMergeMiniMaxH3",
+    "pythonModule": "comfy_extras.nodes_minimax_h3",
+    "packageId": "comfy-core",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.47.0",
+    "frontend": ">=1.59.15",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "ComfyUI 0.47.0 @ 4ff9e8438fef74e5953a852e9ce22b738f0c837a"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "ModelMergeMiniMaxH3",
+    "model/merging/model specific"
+  ],
+  "searchAliases": [
+    "ModelMergeMiniMaxH3",
+    "Смешивание моделей MiniMax H3 по блокам"
+  ],
+  "concepts": [
+    "Смешивание моделей MiniMax H3 по блокам"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned implementation review; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08",
+    "schemaHash": "sha256:3d8c81afd418ff60e14518e96d6c7c170f51284dd59c07f57ac0530742405b9e"
+  },
+  "sources": [
+    {
+      "sourceId": "core.model-merge-mini-max-h3-source",
+      "title": "ModelMergeMiniMaxH3 implementation",
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_minimax_h3.py#L384-L409",
+      "publisher": "Comfy-Org",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "назначение",
+        "параметры",
+        "ограничения"
+      ]
+    }
+  ]
+}

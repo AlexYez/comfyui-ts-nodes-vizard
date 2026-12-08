@@ -2,9 +2,9 @@
   "schemaVersion": "1.0",
   "packageId": "comfyui-timesaver",
   "repository": "https://github.com/AlexYez/comfyui-timesaver",
-  "sourceCommit": "18c863d206a537c8d60c8db6d1c7dbdf4a29721a",
-  "version": "12.13.12",
-  "capturedAt": "2026-11-14",
+  "sourceCommit": "95098d63e7cf9c1ad08003c2a17a07dcc4339519",
+  "version": "12.13.25",
+  "capturedAt": "2026-12-08",
   "nodes": [
     {
       "classType": "TS_AudioLoader",
@@ -21,6 +21,14 @@
       "sourcePath": "nodes/audio/loader/ts_audio_preview.py",
       "sourceLine": 77,
       "documentationPath": "js/docs/TS_AudioPreview/ru.md"
+    },
+    {
+      "classType": "TS_AudioSaver",
+      "displayName": "TS Audio Saver",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/audio/loader/ts_audio_saver.py",
+      "sourceLine": 159,
+      "documentationPath": "js/docs/TS_AudioSaver/ru.md"
     },
     {
       "classType": "TS_MusicStems",
@@ -53,6 +61,22 @@
       "sourcePath": "nodes/audio/ts_whisper.py",
       "sourceLine": 408,
       "documentationPath": "js/docs/TSWhisper/ru.md"
+    },
+    {
+      "classType": "TS_YuE2CheckpointLoader",
+      "displayName": "TS YuE2 Checkpoint Loader",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/audio/ts_yue2_checkpoint_loader.py",
+      "sourceLine": 132,
+      "documentationPath": "js/docs/TS_YuE2CheckpointLoader/ru.md"
+    },
+    {
+      "classType": "TS_YuE2CoverScore",
+      "displayName": "TS YuE2 Cover Score",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/audio/ts_yue2_cover_score.py",
+      "sourceLine": 111,
+      "documentationPath": "js/docs/TS_YuE2CoverScore/ru.md"
     },
     {
       "classType": "TS_MultiReference",
@@ -139,7 +163,7 @@
       "displayName": "TS Remove Background",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_bgrm_birefnet.py",
-      "sourceLine": 1104,
+      "sourceLine": 1230,
       "documentationPath": "js/docs/TS_BGRM_BiRefNet/ru.md"
     },
     {
@@ -163,7 +187,7 @@
       "displayName": "TS Edit Align",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_edit_align.py",
-      "sourceLine": 264,
+      "sourceLine": 273,
       "documentationPath": "js/docs/TS_EditAlign/ru.md"
     },
     {
@@ -211,7 +235,7 @@
       "displayName": "TS Image List to Image Batch",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_image_list_to_batch.py",
-      "sourceLine": 151,
+      "sourceLine": 150,
       "documentationPath": "js/docs/TS_ImageListToImageBatch/ru.md"
     },
     {
@@ -227,7 +251,7 @@
       "displayName": "TS Image Resize",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_image_resize.py",
-      "sourceLine": 306,
+      "sourceLine": 312,
       "documentationPath": "js/docs/TS_ImageResize/ru.md"
     },
     {
@@ -235,7 +259,7 @@
       "displayName": "TS Image Tile Merger",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_image_tile_merger.py",
-      "sourceLine": 217,
+      "sourceLine": 220,
       "documentationPath": "js/docs/TS_ImageTileMerger/ru.md"
     },
     {
@@ -267,7 +291,7 @@
       "displayName": "TS Model Resize",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_model_resize.py",
-      "sourceLine": 248,
+      "sourceLine": 252,
       "documentationPath": "js/docs/TS_ModelResize/ru.md"
     },
     {
@@ -275,7 +299,7 @@
       "displayName": "TS Resolution Selector",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_resolution_selector.py",
-      "sourceLine": 322,
+      "sourceLine": 330,
       "documentationPath": "js/docs/TS_ResolutionSelector/ru.md"
     },
     {
@@ -283,7 +307,7 @@
       "displayName": "TS Restore From Crop",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_restore_from_crop.py",
-      "sourceLine": 175,
+      "sourceLine": 193,
       "documentationPath": "js/docs/TSRestoreFromCrop/ru.md"
     },
     {
@@ -291,7 +315,7 @@
       "displayName": "TS Smart Batch",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_smart_batch.py",
-      "sourceLine": 195,
+      "sourceLine": 196,
       "documentationPath": "js/docs/TS_SmartBatch/ru.md"
     },
     {
@@ -299,7 +323,7 @@
       "displayName": "TS Smart Inpaint",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_smart_inpaint.py",
-      "sourceLine": 720,
+      "sourceLine": 715,
       "documentationPath": "js/docs/TSSmartInpaint/ru.md"
     },
     {
@@ -315,7 +339,7 @@
       "displayName": "TS VAE Fix",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/image/ts_vae_fix.py",
-      "sourceLine": 373,
+      "sourceLine": 375,
       "documentationPath": "js/docs/TS_VAEFix/ru.md"
     },
     {
@@ -323,7 +347,7 @@
       "displayName": "TS Super Prompt",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/llm/super_prompt/ts_super_prompt.py",
-      "sourceLine": 789,
+      "sourceLine": 788,
       "documentationPath": "js/docs/TS_SuperPrompt/ru.md"
     },
     {
@@ -331,7 +355,7 @@
       "displayName": "TS Super Prompt RT",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/llm/super_prompt_rt/ts_super_prompt_rt.py",
-      "sourceLine": 627,
+      "sourceLine": 628,
       "documentationPath": "js/docs/TS_SuperPromptRT/ru.md"
     },
     {
@@ -339,7 +363,7 @@
       "displayName": "TS Qwen 3",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/llm/ts_qwen3_vl.py",
-      "sourceLine": 634,
+      "sourceLine": 605,
       "documentationPath": "js/docs/TS_Qwen3_VL_V3/ru.md"
     },
     {
@@ -419,7 +443,7 @@
       "displayName": "TS Song Creator",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/text/ts_song_creator.py",
-      "sourceLine": 127,
+      "sourceLine": 124,
       "documentationPath": "js/docs/TS_SongCreator/ru.md"
     },
     {
@@ -443,7 +467,7 @@
       "displayName": "TS Compare",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/utils/ts_compare.py",
-      "sourceLine": 309,
+      "sourceLine": 313,
       "documentationPath": "js/docs/TS_Compare/ru.md"
     },
     {
@@ -611,7 +635,7 @@
       "displayName": "TS H3 Regenerate Model",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/latent_upscale/ts_h3_regenerate.py",
-      "sourceLine": 363,
+      "sourceLine": 401,
       "documentationPath": "js/docs/TS_H3RegenerateModel/ru.md"
     },
     {
@@ -619,7 +643,7 @@
       "displayName": "TS H3 Regenerate",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/latent_upscale/ts_h3_regenerate.py",
-      "sourceLine": 363,
+      "sourceLine": 401,
       "documentationPath": "js/docs/TS_H3Regenerate/ru.md"
     },
     {
@@ -627,7 +651,7 @@
       "displayName": "TS Latent Upscale",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/latent_upscale/ts_latent_upscale.py",
-      "sourceLine": 456,
+      "sourceLine": 619,
       "documentationPath": "js/docs/TS_LatentUpscale/ru.md"
     },
     {
@@ -635,7 +659,7 @@
       "displayName": "TS Video Info",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/media/ts_video_info.py",
-      "sourceLine": 98,
+      "sourceLine": 107,
       "documentationPath": "js/docs/TS_VideoInfo/ru.md"
     },
     {
@@ -643,7 +667,7 @@
       "displayName": "TS Video Loader",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/media/ts_video_loader.py",
-      "sourceLine": 407,
+      "sourceLine": 434,
       "documentationPath": "js/docs/TS_VideoLoader/ru.md"
     },
     {
@@ -651,7 +675,7 @@
       "displayName": "TS Video Saver",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/media/ts_video_saver.py",
-      "sourceLine": 644,
+      "sourceLine": 646,
       "documentationPath": "js/docs/TS_VideoSaver/ru.md"
     },
     {
@@ -659,8 +683,16 @@
       "displayName": "TS Animation Preview",
       "pythonModule": "custom_nodes.comfyui-timesaver",
       "sourcePath": "nodes/video/ts_animation_preview.py",
-      "sourceLine": 366,
+      "sourceLine": 368,
       "documentationPath": "js/docs/TS_Animation_Preview/ru.md"
+    },
+    {
+      "classType": "TS_Deflicker",
+      "displayName": "TS Deflicker",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/video/ts_deflicker.py",
+      "sourceLine": 209,
+      "documentationPath": "js/docs/TS_Deflicker/ru.md"
     },
     {
       "classType": "TS_Frame_Interpolation",
@@ -687,6 +719,14 @@
       "documentationPath": "js/docs/TS_LTX_FirstLastFrame/ru.md"
     },
     {
+      "classType": "TS_LTX_ReferenceConditioning",
+      "displayName": "TS LTX Reference Conditioning",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/video/ts_ltx_reference_conditioning.py",
+      "sourceLine": 94,
+      "documentationPath": "js/docs/TS_LTX_ReferenceConditioning/ru.md"
+    },
+    {
       "classType": "TS_RTX_Upscaler",
       "displayName": "TS RTX Upscaler",
       "pythonModule": "custom_nodes.comfyui-timesaver",
@@ -709,6 +749,14 @@
       "sourcePath": "nodes/video/ts_video_depth.py",
       "sourceLine": 353,
       "documentationPath": "js/docs/TS_VideoDepthNode/ru.md"
+    },
+    {
+      "classType": "TS_VideoSeamRepair",
+      "displayName": "TS Video Seam Repair",
+      "pythonModule": "custom_nodes.comfyui-timesaver",
+      "sourcePath": "nodes/video/ts_video_seam_repair.py",
+      "sourceLine": 364,
+      "documentationPath": "js/docs/TS_VideoSeamRepair/ru.md"
     }
   ]
 }

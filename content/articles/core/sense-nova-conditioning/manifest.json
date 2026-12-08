@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.sense-nova-conditioning",
+  "kind": "core",
+  "locale": "ru",
+  "title": "Условия генерации SenseNova",
+  "summary": "Готовит условия SenseNova для изображения, генерации с рассуждением, чередования текста и изображений или самокоррекции. Работает с соответствующим CLIP SenseNova, а не с произвольным текстовым энкодером.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "SenseNovaConditioning",
+    "pythonModule": "comfy_extras.nodes_sensenova",
+    "packageId": "comfy-core",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.47.0",
+    "frontend": ">=1.59.15",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "ComfyUI 0.47.0 @ 4ff9e8438fef74e5953a852e9ce22b738f0c837a"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "SenseNovaConditioning",
+    "model/sampling/sensenova"
+  ],
+  "searchAliases": [
+    "SenseNovaConditioning",
+    "Условия генерации SenseNova"
+  ],
+  "concepts": [
+    "Условия генерации SenseNova"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned implementation review; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08",
+    "schemaHash": "sha256:96668ce2f13ebda30d9d3380bfd4adecaa094a1fbbc150b61ec05ab994ab0389"
+  },
+  "sources": [
+    {
+      "sourceId": "core.sense-nova-conditioning-source",
+      "title": "SenseNovaConditioning implementation",
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_sensenova.py#L44-L200",
+      "publisher": "Comfy-Org",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "назначение",
+        "параметры",
+        "ограничения"
+      ]
+    }
+  ]
+}

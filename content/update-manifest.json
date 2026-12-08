@@ -1,8 +1,8 @@
 {
   "$schema": "schemas/update-manifest.schema.v1.json",
   "schemaVersion": "1.0",
-  "catalogVersion": "0.3.4",
-  "publishedAt": "2026-11-14T00:00:00Z",
+  "catalogVersion": "0.3.5",
+  "publishedAt": "2026-12-08T00:00:00Z",
   "canonicalization": "comfy-nodes-wizard-json-v1",
   "signatureScope": "top-level-manifest-excluding-signature",
   "compatibility": {
@@ -10,10 +10,10 @@
     "frontend": ">=1.48.7"
   },
   "inventory": {
-    "source": "runtime/comfyui-0.45.0.object-info.json",
-    "comfyuiVersion": "0.45.0",
-    "frontendVersion": "1.58.5",
-    "capturedAt": "2026-11-14T00:00:00Z"
+    "source": "runtime/comfyui-0.47.0.object-info.json",
+    "comfyuiVersion": "0.47.0",
+    "frontendVersion": "1.59.15",
+    "capturedAt": "2026-12-08T00:00:00Z"
   },
   "artifacts": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "changes": {
-    "summary": "Ноябрьские обновления: новые локальные ноды до ComfyUI 0.45.0, дополнения TimeSaver 12.13.12 и тематические ссылки NeuroSaver. Alpha; полное человеческое утверждение не выполнено.",
+    "summary": "ComfyUI 0.47.0: пять новых локальных нод; шесть новых нод TimeSaver 12.13.25. Компактная кнопка справочника. Alpha, человеческое утверждение ожидается.",
     "added": [
       "core.bake-texture-from-views",
       "core.batch-cameras",
@@ -56,6 +56,7 @@
       "core.mini-max-h3-context-windows",
       "core.mini-max-h3-image-conditioning",
       "core.mini-max-h3-latent-upscale-with-model",
+      "core.model-merge-mini-max-h3",
       "core.model-merge-mossimage",
       "core.mossimage-control",
       "core.mossimage-layout-prompt",
@@ -63,19 +64,29 @@
       "core.ph3-image-conditioning",
       "core.reference-multi-latent",
       "core.relay-vsrconditioning",
+      "core.sense-nova-conditioning",
+      "core.sense-nova-interleave-decode",
+      "core.split-image-channels",
       "core.text-encode-fibo2",
       "core.text-encode-mossimage-edit",
       "core.text-generate-v2",
       "core.ultra-tex-conditioning",
       "core.vaecompute-dtype",
+      "core.video-deflicker",
       "core.vsrdecode",
       "core.we-vis-one-detect",
+      "custom.comfyui-timesaver.ts-audiosaver",
+      "custom.comfyui-timesaver.ts-deflicker",
       "custom.comfyui-timesaver.ts-editalign",
       "custom.comfyui-timesaver.ts-h3fastvaedecode",
       "custom.comfyui-timesaver.ts-h3regenerate",
       "custom.comfyui-timesaver.ts-h3regeneratemodel",
+      "custom.comfyui-timesaver.ts-ltx-referenceconditioning",
       "custom.comfyui-timesaver.ts-modelresize",
-      "custom.comfyui-timesaver.ts-vaefix"
+      "custom.comfyui-timesaver.ts-vaefix",
+      "custom.comfyui-timesaver.ts-videoseamrepair",
+      "custom.comfyui-timesaver.ts-yue2checkpointloader",
+      "custom.comfyui-timesaver.ts-yue2coverscore"
     ],
     "updated": [
       "core.clip-loader",

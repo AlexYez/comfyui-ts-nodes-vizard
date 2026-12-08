@@ -1,0 +1,34 @@
+{
+  "checkedThrough": "2026-12-08",
+  "comfyui": "0.47.0",
+  "frontend": "1.59.15",
+  "sourceCommit": "4ff9e8438fef74e5953a852e9ce22b738f0c837a",
+  "artifactRun": 48068009283,
+  "timesaverCommit": "95098d63e7cf9c1ad08003c2a17a07dcc4339519",
+  "timesaver": "12.13.25",
+  "addedArticles": [
+    "core.split-image-channels",
+    "core.model-merge-mini-max-h3",
+    "core.video-deflicker",
+    "core.sense-nova-conditioning",
+    "core.sense-nova-interleave-decode",
+    "custom.comfyui-timesaver.ts-audiosaver",
+    "custom.comfyui-timesaver.ts-yue2checkpointloader",
+    "custom.comfyui-timesaver.ts-yue2coverscore",
+    "custom.comfyui-timesaver.ts-deflicker",
+    "custom.comfyui-timesaver.ts-ltx-referenceconditioning",
+    "custom.comfyui-timesaver.ts-videoseamrepair"
+  ],
+  "changedCore": [
+    "CreateCameraInfo",
+    "TextGenerateV2"
+  ],
+  "exampleExecuted": false,
+  "humanApproved": false,
+  "scope": "New local server IDs; targeted core changes. Historical articles and nightly not fully requalified. CosyVoice unchanged; Artius remains a concept, not a server node.",
+  "captureHashes": {
+    "object-info.json": "09e69be83af60c776f529bb7f35a5eabdfb6fed39a08773bac250482ef69eb4f",
+    "system-stats.json": "a6a1e50acd2431ccdd05f80c1d3bdc71df0709128a1c800610f96b3b550cc698",
+    "node-replacements.json": "ffb4cfe580e7c2f01715f64c3604abb7b470f55e2f5aabd0b080e5514cc30547"
+  }
+}

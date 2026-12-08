@@ -38,7 +38,7 @@ class CustomPackCatalogTests(unittest.TestCase):
         timesaver = load(CONTENT / "inventory" / "custom" / "comfyui-timesaver.json")
         cosyvoice = load(CONTENT / "inventory" / "custom" / "comfyui-ts-cosyvoice.json")
         artius = load(CONTENT / "inventory" / "custom" / "comfyui-artius-browser.json")
-        self.assertEqual(len(timesaver["nodes"]), 88)
+        self.assertEqual(len(timesaver["nodes"]), 94)
         self.assertEqual(len(cosyvoice["nodes"]), 7)
         self.assertEqual(artius["nodes"], [])
         self.assertEqual(artius["frontendExtensions"][0]["extensionId"], "timesaver-artius-browser")
@@ -52,8 +52,8 @@ class CustomPackCatalogTests(unittest.TestCase):
 
     def test_november_timesaver_revision_and_experimental_flag(self):
         inventory = load(CONTENT / "inventory/custom/comfyui-timesaver.json")
-        self.assertEqual(inventory["version"], "12.13.12")
-        self.assertEqual(inventory["sourceCommit"], "18c863d206a537c8d60c8db6d1c7dbdf4a29721a")
+        self.assertEqual(inventory["version"], "12.13.25")
+        self.assertEqual(inventory["sourceCommit"], "95098d63e7cf9c1ad08003c2a17a07dcc4339519")
         nag = next(item for item in custom_manifests() if item["runtimeIdentity"]["classType"] == "TS_NAG")
         self.assertTrue(nag["experimental"])
         body = (CONTENT / "articles/custom/comfyui-timesaver/ts-nag/ru.md").read_text(encoding="utf-8")

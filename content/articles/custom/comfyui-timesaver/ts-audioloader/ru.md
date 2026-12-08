@@ -1,5 +1,11 @@
 # TS Audio Loader
 
+<!-- dec08:start -->
+**TimeSaver 12.13.25.** Полноэкранный редактор открывается кнопкой над волной. Вписать сохраняет выделение, а Сбросить обрезку выбирает весь файл. Вход path от Batch Source главнее выбранного файла: обрезка интерфейса к нему не применяется. Для расчёта числа кадров используйте duration_seconds; duration округляется вверх.
+
+[Текущая справка автора](https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/js/docs/TS_AudioLoader/ru.md).
+<!-- dec08:end -->
+
 <!-- november-update:start -->
 ## Изменения в TimeSaver 12.13.5
 

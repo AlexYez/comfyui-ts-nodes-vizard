@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "custom.comfyui-timesaver.ts-yue2coverscore",
+  "kind": "custom",
+  "locale": "ru",
+  "title": "TS YuE2 Cover Score",
+  "summary": "Принимает отрезок из TS Audio Loader и энкодер SheetSage2. Выходы style, lyrics и abc подключаются к YuE2 Generate Music в режиме full. ABC содержит мелодию, аккорды и разметку тактов. Для кавера с голосом впишите текст песни в TS Song Creator.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "TS_YuE2CoverScore",
+    "pythonModule": "custom_nodes.comfyui-timesaver",
+    "packageId": "comfyui-timesaver",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.32.0",
+    "frontend": ">=1.48.7",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "comfyui-timesaver 12.13.25 @ 95098d63e7cf9c1ad08003c2a17a07dcc4339519"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "custom nodes",
+    "comfyui-timesaver",
+    "TS_YuE2CoverScore"
+  ],
+  "searchAliases": [
+    "TS_YuE2CoverScore",
+    "TS YuE2 Cover Score"
+  ],
+  "concepts": [
+    "сторонняя нода ComfyUI"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned upstream source and embedded Russian documentation; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08"
+  },
+  "sources": [
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-yue2coverscore-source-1",
+      "title": "TS YuE2 Cover Score in comfyui-timesaver 12.13.25",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/nodes/audio/ts_yue2_cover_score.py#L111",
+      "publisher": "AlexYez",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "runtime registration",
+        "implementation"
+      ]
+    },
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-yue2coverscore-source-2",
+      "title": "Embedded Russian documentation for TS YuE2 Cover Score",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/js/docs/TS_YuE2CoverScore/ru.md",
+      "publisher": "AlexYez",
+      "kind": "documentation",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "usage",
+        "parameters",
+        "limitations"
+      ]
+    }
+  ]
+}

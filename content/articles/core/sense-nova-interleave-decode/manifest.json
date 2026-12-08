@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.sense-nova-interleave-decode",
+  "kind": "core",
+  "locale": "ru",
+  "title": "Извлечение результата SenseNova Interleave",
+  "summary": "Извлекает текст, изображения и рассуждение из истории, созданной SenseNova Conditioning в режиме interleave или self-correction. Это разбор накопленного результата, а не обычный VAE Decode для произвольного латента.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "SenseNovaInterleaveDecode",
+    "pythonModule": "comfy_extras.nodes_sensenova",
+    "packageId": "comfy-core",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.47.0",
+    "frontend": ">=1.59.15",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "ComfyUI 0.47.0 @ 4ff9e8438fef74e5953a852e9ce22b738f0c837a"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "SenseNovaInterleaveDecode",
+    "model/sampling/sensenova"
+  ],
+  "searchAliases": [
+    "SenseNovaInterleaveDecode",
+    "Извлечение результата SenseNova Interleave"
+  ],
+  "concepts": [
+    "Извлечение результата SenseNova Interleave"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned implementation review; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08",
+    "schemaHash": "sha256:caa4981463b334d34cdf3680cf30c335c9b2a761b216528350a370d0da69005c"
+  },
+  "sources": [
+    {
+      "sourceId": "core.sense-nova-interleave-decode-source",
+      "title": "SenseNovaInterleaveDecode implementation",
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_sensenova.py#L333-L388",
+      "publisher": "Comfy-Org",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "назначение",
+        "параметры",
+        "ограничения"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.video-deflicker",
+  "kind": "core",
+  "locale": "ru",
+  "title": "Подавление мерцания с оптическим потоком",
+  "summary": "Уменьшает межкадровые различия после покадровой обработки видео. Сопоставляет движение через RAFT и корректирует кадры с сохранением привязки к их собственным деталям. Требует подключённую модель OPTICAL_FLOW.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "VideoDeflicker",
+    "pythonModule": "comfy_extras.nodes_video_deflicker",
+    "packageId": "comfy-core",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.47.0",
+    "frontend": ">=1.59.15",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "ComfyUI 0.47.0 @ 4ff9e8438fef74e5953a852e9ce22b738f0c837a"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "VideoDeflicker",
+    "video"
+  ],
+  "searchAliases": [
+    "VideoDeflicker",
+    "Подавление мерцания с оптическим потоком"
+  ],
+  "concepts": [
+    "Подавление мерцания с оптическим потоком"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned implementation review; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08",
+    "schemaHash": "sha256:d83a93823ca3ef6f0dcfcd0d3f8fb99966955fdbeedb0694bbf8091e78976829"
+  },
+  "sources": [
+    {
+      "sourceId": "core.video-deflicker-source",
+      "title": "VideoDeflicker implementation",
+      "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_video_deflicker.py#L80-L185",
+      "publisher": "Comfy-Org",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "назначение",
+        "параметры",
+        "ограничения"
+      ]
+    }
+  ]
+}

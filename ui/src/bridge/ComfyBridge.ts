@@ -42,9 +42,10 @@ export class ComfyBridge {
       ],
       actionBarButtons: [
         {
-          icon: "pi pi-book",
-          label: "TS Nodes Wizard",
-          tooltip: "Open the node reference",
+          icon: "pi pi-sitemap",
+          tooltip: callbacks.locale().toLowerCase().startsWith("ru")
+            ? "TS Nodes Wizard — справочник нод"
+            : "TS Nodes Wizard — node reference",
           class: "nodes-wizard-action",
           onClick: () => callbacks.open()
         }

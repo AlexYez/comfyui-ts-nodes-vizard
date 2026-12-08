@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/article-research.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "core.model-merge-mini-max-h3",
+  "node": {
+    "classType": "ModelMergeMiniMaxH3",
+    "pythonModule": "comfy_extras.nodes_minimax_h3",
+    "origin": "backend"
+  },
+  "baseline": {
+    "comfyui": "0.47.0",
+    "frontend": "1.59.15",
+    "sourceCommit": "4ff9e8438fef74e5953a852e9ce22b738f0c837a",
+    "embeddedDocs": "implementation primary",
+    "workflowTemplatesJson": "not executed in this update"
+  },
+  "state": "source_reviewed",
+  "reviewMode": "automated_assisted",
+  "evidence": {
+    "runtimeInventory": "runtime/comfyui-0.47.0.object-info.json",
+    "sourceLocations": [
+      {
+        "url": "https://github.com/Comfy-Org/ComfyUI/blob/4ff9e8438fef74e5953a852e9ce22b738f0c837a/comfy_extras/nodes_minimax_h3.py#L384-L409",
+        "path": "comfy_extras/nodes_minimax_h3.py",
+        "lines": "384-409"
+      }
+    ],
+    "embeddedDocs": [],
+    "workflows": []
+  },
+  "checks": {
+    "implementationRead": true,
+    "runtimeCompared": true,
+    "officialCasesInspected": false,
+    "exampleSchemaValidated": false,
+    "exampleExecuted": false,
+    "russianEdited": true,
+    "factsRecheckedAfterEditing": true
+  },
+  "knownGaps": [
+    "Human approval pending; no model execution or official workflow qualification in this update"
+  ],
+  "updatedAt": "2026-12-08"
+}

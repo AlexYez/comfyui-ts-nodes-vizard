@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "custom.comfyui-timesaver.ts-ltx-referenceconditioning",
+  "kind": "custom",
+  "locale": "ru",
+  "title": "TS LTX Reference Conditioning",
+  "summary": "Даёт LTX 2.5 опорное изображение на протяжении всей генерации. На выходе — модель с референсом. Веса, VAE и LoRA для этого режима отдельно скачивать не нужно, используется ваш обычный видео-VAE LTX.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "TS_LTX_ReferenceConditioning",
+    "pythonModule": "custom_nodes.comfyui-timesaver",
+    "packageId": "comfyui-timesaver",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.32.0",
+    "frontend": ">=1.48.7",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "comfyui-timesaver 12.13.25 @ 95098d63e7cf9c1ad08003c2a17a07dcc4339519"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "custom nodes",
+    "comfyui-timesaver",
+    "TS_LTX_ReferenceConditioning"
+  ],
+  "searchAliases": [
+    "TS_LTX_ReferenceConditioning",
+    "TS LTX Reference Conditioning"
+  ],
+  "concepts": [
+    "сторонняя нода ComfyUI"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned upstream source and embedded Russian documentation; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08"
+  },
+  "sources": [
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-ltx-referenceconditioning-source-1",
+      "title": "TS LTX Reference Conditioning in comfyui-timesaver 12.13.25",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/nodes/video/ts_ltx_reference_conditioning.py#L94",
+      "publisher": "AlexYez",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "runtime registration",
+        "implementation"
+      ]
+    },
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-ltx-referenceconditioning-source-2",
+      "title": "Embedded Russian documentation for TS LTX Reference Conditioning",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/js/docs/TS_LTX_ReferenceConditioning/ru.md",
+      "publisher": "AlexYez",
+      "kind": "documentation",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "usage",
+        "parameters",
+        "limitations"
+      ]
+    }
+  ]
+}

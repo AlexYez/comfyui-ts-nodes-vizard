@@ -20,7 +20,7 @@
     "comfyui": ">=0.32.0",
     "frontend": ">=1.48.7",
     "verifiedOn": "2026-10-03",
-    "sourceRevision": "TimeSaver 12.13.12 @ 18c863d206a537c8d60c8db6d1c7dbdf4a29721a; source inventory only"
+    "sourceRevision": "TimeSaver 12.13.12 @ 18c863d206a537c8d60c8db6d1c7dbdf4a29721a; source inventory only; registration checked at 95098d63e7cf9c1ad08003c2a17a07dcc4339519"
   },
   "relations": {
     "related": [],
@@ -58,6 +58,17 @@
       "supports": [
         "регистрация ноды",
         "реализация"
+      ]
+    },
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-sam-medialoader-dec08-registration",
+      "title": "TimeSaver 12.13.25 registration (not full article re-review)",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/nodes/image/sam_media_loader/ts_sam_media_loader.py",
+      "publisher": "AlexYez",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "runtime registration only"
       ]
     }
   ]

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../../schemas/article.schema.v1.json",
+  "schemaVersion": "1.0",
+  "articleId": "custom.comfyui-timesaver.ts-videoseamrepair",
+  "kind": "custom",
+  "locale": "ru",
+  "title": "TS Video Seam Repair",
+  "summary": "Подключите кадры сразу после VAE Decode к images, а тот же эпизод до апскейла к reference. Длины, кадрирование и порядок кадров должны совпадать. Выход идёт в Video Saver. Ставьте ноду до кропа, ресайза и дополнительного апскейла: после них координаты сетки меняются.",
+  "body": "ru.md",
+  "runtimeIdentity": {
+    "classType": "TS_VideoSeamRepair",
+    "pythonModule": "custom_nodes.comfyui-timesaver",
+    "packageId": "comfyui-timesaver",
+    "origin": "backend",
+    "aliases": []
+  },
+  "status": "draft",
+  "experimental": false,
+  "compatibility": {
+    "comfyui": ">=0.32.0",
+    "frontend": ">=1.48.7",
+    "verifiedOn": "2026-12-08",
+    "sourceRevision": "comfyui-timesaver 12.13.25 @ 95098d63e7cf9c1ad08003c2a17a07dcc4339519"
+  },
+  "relations": {
+    "related": [],
+    "alternatives": [],
+    "replacedBy": null
+  },
+  "tags": [
+    "custom nodes",
+    "comfyui-timesaver",
+    "TS_VideoSeamRepair"
+  ],
+  "searchAliases": [
+    "TS_VideoSeamRepair",
+    "TS Video Seam Repair"
+  ],
+  "concepts": [
+    "сторонняя нода ComfyUI"
+  ],
+  "assets": [],
+  "editorial": {
+    "state": "in_review",
+    "owner": "TS Nodes Wizard editorial",
+    "reviewedBy": "Pinned upstream source and embedded Russian documentation; human approval pending",
+    "reviewedAt": "2026-12-08",
+    "factsReviewedAt": "2026-12-08"
+  },
+  "sources": [
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-videoseamrepair-source-1",
+      "title": "TS Video Seam Repair in comfyui-timesaver 12.13.25",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/nodes/video/ts_video_seam_repair.py#L364",
+      "publisher": "AlexYez",
+      "kind": "source",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "runtime registration",
+        "implementation"
+      ]
+    },
+    {
+      "sourceId": "custom.comfyui-timesaver.ts-videoseamrepair-source-2",
+      "title": "Embedded Russian documentation for TS Video Seam Repair",
+      "url": "https://github.com/AlexYez/comfyui-timesaver/blob/95098d63e7cf9c1ad08003c2a17a07dcc4339519/js/docs/TS_VideoSeamRepair/ru.md",
+      "publisher": "AlexYez",
+      "kind": "documentation",
+      "accessedAt": "2026-12-08",
+      "supports": [
+        "usage",
+        "parameters",
+        "limitations"
+      ]
+    }
+  ]
+}
